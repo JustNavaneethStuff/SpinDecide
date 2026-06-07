@@ -41,7 +41,7 @@ Test Spin → Edit → Wheel and guest sign-in after publishing. If edit/wheel l
 
 ## Feedback
 
-Open a [GitHub Issue](../../issues) for bugs and ideas.
+Open an issue on the repo **Issues** tab for bugs and ideas.
 
 ## License
 
