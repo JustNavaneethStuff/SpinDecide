@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin — SpinDecide</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="app app-wheel">
+    <nav class="page-nav">
+      <a href="spin-lists.html" class="back-link">← Lists</a>
+    </nav>
+
+    <header class="header header-compact">
+      <h1 id="list-name">Spin</h1>
+      <p id="spin-mode-label" class="subtitle"></p>
+    </header>
+
+    <div class="wheel-layout">
+      <div class="wheel-main">
+        <div class="wheel-container">
+          <div class="wheel-pointer" aria-hidden="true"></div>
+          <canvas id="wheel" aria-label="Spin wheel"></canvas>
+        </div>
+
+        <p id="result" class="result" aria-live="polite"></p>
+        <a id="sublist-btn" class="btn btn-secondary btn-block hidden" href="#" hidden>Spin</a>
+        <button type="button" id="spin-btn" class="btn btn-primary btn-block" disabled>Spin</button>
+        <p id="empty-hint" class="empty-state">Add at least one option in Edit to spin.</p>
+        <p id="all-hidden-hint" class="empty-state hidden">All options are hidden. Restore some to spin again.</p>
+      </div>
+
+      <aside class="spin-controls">
+        <div class="spin-controls-search">
+          <input
+            type="search"
+            id="options-search"
+            class="spin-search"
+            placeholder="Search options…"
+            autocomplete="off"
+            aria-label="Search on wheel and hidden options"
+          >
+        </div>
+
+        <div class="control-group">
+          <h2 class="list-heading">On wheel</h2>
+          <ul id="active-options" class="spin-option-list" aria-live="polite"></ul>
+          <p id="no-active" class="empty-state hidden">No options on the wheel.</p>
+          <p id="no-active-results" class="empty-state hidden">No on-wheel matches.</p>
+        </div>
+
+        <div id="hidden-section" class="control-group hidden">
+          <h2 class="list-heading">Hidden</h2>
+          <ul id="hidden-options" class="spin-option-list" aria-live="polite"></ul>
+          <p id="no-hidden-results" class="empty-state hidden">No hidden matches.</p>
+        </div>
+
+        <button type="button" id="reset-btn" class="btn btn-secondary btn-block hidden">Reset all</button>
+      </aside>
+    </div>
+  </main>
+
+  <script src="../js/lib/auth.js"></script>
+  <script src="../js/lib/help.js"></script>
+  <script src="../js/lib/feedback-btn.js"></script>
+  <script src="../js/lib/storage.js"></script>
+  <script src="../js/lib/modal.js"></script>
+  <script src="../js/lib/migrate-lists.js"></script>
+  <script src="../js/lib/auth-ui.js"></script>
+  <script src="../js/lib/utils.js"></script>
+  <script src="../js/lib/spin-session.js"></script>
+  <script src="../js/lib/animations.js"></script>
+  <script src="../js/wheel.js"></script>
+</body>
+</html>

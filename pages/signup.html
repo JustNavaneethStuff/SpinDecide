@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up — SpinDecide</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="app">
+    <nav class="page-nav">
+      <a href="../index.html" class="back-link">← Home</a>
+    </nav>
+
+    <header class="header header-compact">
+      <h1>Sign up</h1>
+      <p class="subtitle">Create an account or continue with Google.</p>
+    </header>
+
+    <form id="signup-form" class="auth-form">
+      <label class="field-label" for="first-name">First name</label>
+      <input type="text" id="first-name" class="field-input" autocomplete="given-name" required>
+
+      <label class="field-label" for="email">Email</label>
+      <input type="email" id="email" class="field-input" autocomplete="email" required>
+
+      <label class="field-label" for="password">Password</label>
+      <input type="password" id="password" class="field-input" autocomplete="new-password" required>
+
+      <p id="auth-error" class="auth-error hidden"></p>
+
+      <button type="submit" class="btn btn-primary btn-block">Create account</button>
+    </form>
+
+    <div class="auth-divider"><span>or</span></div>
+
+    <button type="button" id="google-signup" class="btn btn-secondary btn-block btn-google">
+      Continue with Google
+    </button>
+
+    <button type="button" id="guest-signup" class="btn btn-ghost btn-block">Sign in as guest</button>
+
+    <p class="auth-switch">
+      Already have an account? <a href="login.html">Sign in</a>
+    </p>
+  </main>
+
+  <script src="../js/lib/auth.js"></script>
+  <script src="../js/lib/storage.js"></script>
+  <script src="../js/lib/modal.js"></script>
+  <script src="../js/lib/migrate-lists.js"></script>
+  <script src="../js/lib/help.js"></script>
+  <script src="../js/lib/feedback-btn.js"></script>
+  <script src="../js/signup-page.js"></script>
+  <script src="../js/lib/animations.js"></script>
+</body>
+</html>

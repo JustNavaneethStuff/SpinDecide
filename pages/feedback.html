@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback — SpinDecide</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="app">
+    <nav class="page-nav">
+      <a href="../index.html" class="back-link">← Home</a>
+    </nav>
+
+    <header class="header header-compact">
+      <h1>Send feedback</h1>
+      <p class="subtitle">Tell us what’s working and what could be better.</p>
+    </header>
+
+    <form id="feedback-form" class="feedback-form">
+      <label class="field-label" for="feedback-title">Title</label>
+      <input
+        type="text"
+        id="feedback-title"
+        class="field-input"
+        placeholder="Brief summary…"
+        autocomplete="off"
+        required
+      >
+
+      <label class="field-label" for="feedback-body">Body</label>
+      <textarea
+        id="feedback-body"
+        class="field-input field-textarea"
+        placeholder="Describe your feedback…"
+        rows="6"
+        required
+      ></textarea>
+
+      <p class="feedback-note">Send isn’t hooked up yet — we’ll wire that up later.</p>
+
+      <button type="button" id="send-feedback" class="btn btn-primary btn-block" disabled>Send</button>
+    </form>
+  </main>
+
+  <script src="../js/lib/auth.js"></script>
+  <script src="../js/lib/modal.js"></script>
+  <script src="../js/lib/auth-ui.js"></script>
+  <script src="../js/lib/help.js"></script>
+  <script src="../js/feedback-page.js"></script>
+  <script src="../js/lib/animations.js"></script>
+</body>
+</html>

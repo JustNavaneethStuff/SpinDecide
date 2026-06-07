@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help — SpinDecide</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="help-body">
+  <main class="app app-help">
+    <nav class="page-nav">
+      <a href="../index.html" class="back-link">← Home</a>
+    </nav>
+
+    <header class="header header-compact">
+      <h1>Help</h1>
+      <p class="subtitle">How to use SpinDecide.</p>
+    </header>
+
+    <div class="help-panel">
+      <div class="help-panel-toolbar">
+        <input
+          type="search"
+          id="help-search"
+          class="help-search"
+          placeholder="Search documentation…"
+          autocomplete="off"
+          aria-label="Search documentation"
+        >
+      </div>
+
+      <div class="help-panel-scroll" id="help-scroll">
+        <article class="help-content" id="help-content">
+          <section class="help-section">
+            <h2>Getting started</h2>
+            <p>SpinDecide helps you pick randomly from lists — dinner ideas, weekend plans, takeout cuisines, and more.</p>
+            <p>From the home screen, choose <strong>Spin</strong> to use the wheel, or <strong>Edit</strong> to manage your lists.</p>
+          </section>
+
+          <section class="help-section">
+            <h2>Edit → Lists</h2>
+            <ul class="help-list">
+              <li><strong>Add list</strong> — creates a new list. You can name it here or on the next screen.</li>
+              <li><strong>Rename</strong> — click a list name inline to change it.</li>
+              <li><strong>Options</strong> — opens the option editor for that list.</li>
+              <li><strong>×</strong> — deletes the list and all its options.</li>
+              <li><strong>Search</strong> — filters lists by name.</li>
+            </ul>
+            <p class="help-note">If you leave a new list without a name <em>and</em> without options, it is removed automatically. If it has options but no name, you must name it before leaving.</p>
+          </section>
+
+          <section class="help-section">
+            <h2>Edit → Options</h2>
+            <ul class="help-list">
+              <li>Add, rename, or delete options on the wheel.</li>
+              <li><strong>Add sublist</strong> — links an option to its own spin list (e.g. Dinner → Takeout → Chinese, Italian…).</li>
+              <li>After creating a sublist, add options in the linked list’s editor.</li>
+              <li><strong>Search</strong> — filters options while you edit.</li>
+            </ul>
+          </section>
+
+          <section class="help-section">
+            <h2>Spin → Lists</h2>
+            <ul class="help-list">
+              <li><strong>Regular spin</strong> — standard wheel. Hide options manually from the side panel if you like.</li>
+              <li><strong>Diminished spin</strong> — each result stays on the wheel until you spin again; the previous pick is then hidden. Useful for ordering a week of meals without repeats.</li>
+              <li><strong>Show sublists</strong> — toggle to show or hide linked sublists in this menu (off by default).</li>
+              <li>Lists with no options cannot be spun until you add some in Edit.</li>
+            </ul>
+          </section>
+
+          <section class="help-section">
+            <h2>The wheel</h2>
+            <ul class="help-list">
+              <li>Press <strong>Spin</strong> to pick a random visible option.</li>
+              <li>Options with a sublist show <strong>›</strong> on the wheel. After landing on one, <strong>Spin {name} →</strong> opens that sublist’s wheel.</li>
+              <li>The side panel lets you <strong>Hide</strong> or <strong>Restore</strong> options, with a shared search bar.</li>
+              <li><strong>Reset all</strong> brings every hidden option back.</li>
+              <li>The wheel keeps its position between spins until you reset or leave the page.</li>
+            </ul>
+          </section>
+
+          <section class="help-section">
+            <h2>Data &amp; tips</h2>
+            <ul class="help-list">
+              <li>Lists are saved in your browser (<code>localStorage</code>). Spin session state uses <code>sessionStorage</code> per tab.</li>
+              <li>For best results, run the app through a local server (<code>npx serve .</code>) rather than opening files directly.</li>
+            </ul>
+          </section>
+        </article>
+
+        <p id="help-no-results" class="empty-state hidden">No documentation matches your search.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/lib/auth.js"></script>
+  <script src="../js/lib/modal.js"></script>
+  <script src="../js/lib/auth-ui.js"></script>
+  <script src="../js/lib/utils.js"></script>
+  <script src="../js/lib/feedback-btn.js"></script>
+  <script src="../js/help-page.js"></script>
+  <script src="../js/lib/animations.js"></script>
+</body>
+</html>

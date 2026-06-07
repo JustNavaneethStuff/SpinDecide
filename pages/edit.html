@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit list — SpinDecide</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="app">
+    <nav class="page-nav">
+      <a href="edit-lists.html" class="back-link" id="back-link">← Lists</a>
+    </nav>
+
+    <header class="header header-compact">
+      <label class="list-name-label" for="list-name-input">List name</label>
+      <input
+        type="text"
+        id="list-name-input"
+        class="list-name-input"
+        placeholder="List name"
+        autocomplete="off"
+        aria-label="List name"
+      >
+    </header>
+
+    <section class="input-section">
+      <input
+        type="text"
+        id="option-input"
+        placeholder="Add an option…"
+        autocomplete="off"
+        aria-label="New option"
+      >
+      <button type="button" id="add-btn" class="btn btn-primary">Add</button>
+    </section>
+
+    <section class="search-section">
+      <input
+        type="search"
+        id="search-input"
+        placeholder="Search options…"
+        autocomplete="off"
+        aria-label="Search options"
+      >
+    </section>
+
+    <section class="list-section">
+      <h2 class="list-heading">Options</h2>
+      <ul id="options-list" class="options-list editable" aria-live="polite"></ul>
+      <p id="empty-state" class="empty-state">No options yet. Add one above.</p>
+      <p id="no-results" class="empty-state hidden">No options match your search.</p>
+    </section>
+
+    <button type="button" id="delete-list-btn" class="btn btn-danger btn-block">Delete list</button>
+  </main>
+
+  <script src="../js/lib/auth.js"></script>
+  <script src="../js/lib/help.js"></script>
+  <script src="../js/lib/feedback-btn.js"></script>
+  <script src="../js/lib/storage.js"></script>
+  <script src="../js/lib/modal.js"></script>
+  <script src="../js/lib/migrate-lists.js"></script>
+  <script src="../js/lib/auth-ui.js"></script>
+  <script src="../js/lib/utils.js"></script>
+  <script src="../js/lib/animations.js"></script>
+  <script src="../js/edit.js"></script>
+</body>
+</html>

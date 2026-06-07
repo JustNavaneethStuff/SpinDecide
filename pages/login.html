@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in — SpinDecide</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="app">
+    <nav class="page-nav">
+      <a href="../index.html" class="back-link">← Home</a>
+    </nav>
+
+    <header class="header header-compact">
+      <h1>Sign in</h1>
+    </header>
+
+    <form id="login-form" class="auth-form">
+      <label class="field-label" for="identifier">Name/email</label>
+      <input type="text" id="identifier" class="field-input" autocomplete="username" required>
+
+      <label class="field-label" for="password">Password</label>
+      <input type="password" id="password" class="field-input" autocomplete="current-password">
+
+      <p id="auth-error" class="auth-error hidden"></p>
+
+      <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+    </form>
+
+    <div class="auth-divider"><span>or</span></div>
+
+    <button type="button" id="google-signin" class="btn btn-secondary btn-block btn-google">
+      Continue with Google
+    </button>
+
+    <button type="button" id="guest-signin" class="btn btn-ghost btn-block">Sign in as guest</button>
+
+    <p class="auth-switch">
+      No account? <a href="signup.html">Sign up</a>
+    </p>
+  </main>
+
+  <script src="../js/lib/auth.js"></script>
+  <script src="../js/lib/storage.js"></script>
+  <script src="../js/lib/modal.js"></script>
+  <script src="../js/lib/migrate-lists.js"></script>
+  <script src="../js/lib/help.js"></script>
+  <script src="../js/lib/feedback-btn.js"></script>
+  <script src="../js/login-page.js"></script>
+  <script src="../js/lib/animations.js"></script>
+</body>
+</html>

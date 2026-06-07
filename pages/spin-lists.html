@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choose a list — SpinDecide</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="app">
+    <nav class="page-nav">
+      <a href="../index.html" class="back-link">← Home</a>
+    </nav>
+
+    <header class="header">
+      <h1>Spin</h1>
+      <p class="subtitle">Pick a list and choose regular or diminished spin.</p>
+    </header>
+
+    <section class="search-section">
+      <input
+        type="search"
+        id="search-input"
+        placeholder="Search lists…"
+        autocomplete="off"
+        aria-label="Search lists"
+      >
+    </section>
+
+    <label class="toggle-switch">
+      <span class="toggle-label">Show sublists</span>
+      <span class="toggle-control">
+        <input type="checkbox" id="show-sublists-toggle" class="toggle-input">
+        <span class="toggle-slider"></span>
+      </span>
+    </label>
+
+    <ul id="lists" class="picker-list" aria-live="polite"></ul>
+    <p id="empty-state" class="empty-state hidden">No lists yet. Create one in Edit first.</p>
+    <p id="no-results" class="empty-state hidden">No lists match your search.</p>
+  </main>
+
+  <script src="../js/lib/auth.js"></script>
+  <script src="../js/lib/help.js"></script>
+  <script src="../js/lib/feedback-btn.js"></script>
+  <script src="../js/lib/storage.js"></script>
+  <script src="../js/lib/modal.js"></script>
+  <script src="../js/lib/migrate-lists.js"></script>
+  <script src="../js/lib/auth-ui.js"></script>
+  <script src="../js/lib/utils.js"></script>
+  <script src="../js/lib/animations.js"></script>
+  <script src="../js/spin-lists.js"></script>
+</body>
+</html>
