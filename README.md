@@ -39,6 +39,10 @@ After enabling Pages (Settings → Pages → branch `main`, folder `/`), the sit
 
 Test Spin → Edit → Wheel and guest sign-in after publishing. If edit/wheel links fail on Pages, run locally with `npx serve .` or open list pages via `.html` URLs.
 
+## Bug log
+
+See [BUGS.md](BUGS.md) for a history of issues found during beta development (fixed and open).
+
 ## Feedback
 
 Open an issue on the repo **Issues** tab for bugs and ideas.
